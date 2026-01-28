@@ -1,0 +1,44 @@
+# PowerShell
+*.ps1xml
+*.psd1
+
+# Credentials and sensitive data
+*.credential
+*.cred
+credentials.txt
+*.key
+*.secret
+
+# Logs
+*.log
+*.txt
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Test results
+TestResults/
+*.trx
+
+# Backup files
+*.bak
+*.backup
+*-old.*
+
+# Compiled scripts
+*.exe
+*.dll
+
+# Package manager
+packages/
+.nuget/
